@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this code or these datasets, please cite the paper."
+type: software
+license: MIT
+title: "ReLog"
+authors:
+  - family-names: Wang
+    given-names: Xin
+  - family-names: Feng
+    given-names: Yang
+  - family-names: Jiao
+    given-names: Xiaoqian
+  - family-names: Zhang
+    given-names: Yang
+  - family-names: Li
+    given-names: Zhenhao
+  - family-names: Ding
+    given-names: Zishuo
+preferred-citation:
+  type: conference-paper
+  title: "ReLog: Execution-Aware Logging with Runtime Feedback for LLM-Oriented Debugging"
+  authors:
+    - family-names: Wang
+      given-names: Xin
+    - family-names: Feng
+      given-names: Yang
+    - family-names: Jiao
+      given-names: Xiaoqian
+    - family-names: Zhang
+      given-names: Yang
+    - family-names: Li
+      given-names: Zhenhao
+    - family-names: Ding
+      given-names: Zishuo
+  collection-title: "Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering"
+  year: 2026
+  doi: "10.1145/3832783.3837463"
+  url: "https://doi.org/10.1145/3832783.3837463"
